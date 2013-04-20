@@ -1,4 +1,4 @@
-### Welcome to the Coder's Club Wiki!
+### [Welcome to the Coder's Club Wiki!]()
 
 This is where we hope to pool our efforts to build up a strong collection of documentation materials.
 
@@ -7,7 +7,7 @@ This wiki contains:
 * Suggestions for useful commands and libraries.
 * Some simple demonstration code snippets.
 
-### Editing the Wiki
+### [Editing the Wiki]()
 The overall message is this:    **The More the Merrier**
 
 We want everyone to edit and use this as much as possible.  If you've already got a page of useful links, help us out, by merging it into this wiki.
@@ -19,4 +19,4 @@ That said, there are a couple of guidelines we want to suggest:
 5. **Read before you edit:**  Make sure you're not repeating old work, make sure you find the best place to put 
 in your contributions.
 2. **Document:** After editing, comment at the bottom what you have changed as best as possible.
-2. **Use MediaWiki markup:** If everyone uses the same markup language, it will be easier for everyone to be involved.
+2. **Use [Markdown](https://help.github.com/articles/github-flavored-markdown) markup:** If everyone uses the same markup language, it will be easier for everyone to be involved.
