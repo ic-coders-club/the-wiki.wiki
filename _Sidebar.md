@@ -1,3 +1,9 @@
 [Home](Home)
 
-[List of languages](List of languages)
+[BASH](BASH)
+
+[C++]()
+
+[LaTeX]()
+
+[vim]()
