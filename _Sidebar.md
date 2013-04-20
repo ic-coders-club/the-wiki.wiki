@@ -2,8 +2,8 @@
 
 [BASH](BASH)
 
-[C++]()
+[C++](C++)
 
-[LaTeX]()
+[LaTeX](LaTeX)
 
-[vim]()
+[vim](vim)
