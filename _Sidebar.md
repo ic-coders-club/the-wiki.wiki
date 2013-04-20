@@ -1,9 +1,9 @@
-[Home](Home)
+[Home](wiki/Home)
 
-[BASH](BASH)
+[BASH](wiki/BASH)
 
-[C++](C++)
+[C++](wiki/C++)
 
-[LaTeX](LaTeX)
+[LaTeX](wiki/LaTeX)
 
-[vim](vim)
+[vim](wiki/vim)
