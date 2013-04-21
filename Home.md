@@ -20,3 +20,8 @@ That said, there are a couple of guidelines we want to suggest:
 in your contributions.
 2. **Document:** After editing, comment at the bottom what you have changed as best as possible.
 2. **Use [Markdown](https://help.github.com/articles/github-flavored-markdown) markup:** If everyone uses the same markup language, it will be easier for everyone to be involved.
+
+### [Snippets]()
+If you check this repository out, you will get a few snippets demonstrating certain ideas.
+They are small ( <40 lines), simple examples of how to use a command, or some feature of a given language.
+For more information look at the [README](https://github.com/benkrikler/the-wiki/blob/master/README.md) for this repository.
