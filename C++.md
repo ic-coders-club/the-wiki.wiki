@@ -1,4 +1,4 @@
 That most vital of programming of languages..
 
-### [Useful commands](C++ Useful commands)
+### [Useful commands](C++ commands)
 ### [Useful Links](C++ Links)
