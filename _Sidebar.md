@@ -1,8 +1,8 @@
-* [Home](wiki/Home)
-* [Wiki help](wiki/Wiki-help)
+* [[Home]]
+* [[Wiki help]]
 
 Languages:
-* [BASH](wiki/BASH)
-* [C++](wiki/C++)
-* [LaTeX](wiki/LaTeX)
-* [vim](wiki/vim)
+* [[BASH]]
+* [[C++]]
+* [[LaTeX]]
+* [[vim]]
