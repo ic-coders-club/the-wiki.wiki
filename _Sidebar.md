@@ -1,5 +1,5 @@
 * [Home](wiki/Home)
-* [Guidelines](wiki/Guidelines)
+* [Guidelines](wiki/Wiki help)
 
 Languages:
 * [BASH](wiki/BASH)
