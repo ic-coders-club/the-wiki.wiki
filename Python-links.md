@@ -1,1 +1,1 @@
-* Very useful function for command line argument parsing [argparse](http://docs.python.org/3.4/library/argparse.html)
+* Very useful function for command line argument parsing [argparse](http://docs.python.org/3.4/library/argparse.html). Reading the full documentation (will take at most an hour) is worth the time. 
