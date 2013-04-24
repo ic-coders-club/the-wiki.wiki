@@ -6,3 +6,4 @@ Languages:
 * [[C++]]
 * [[LaTeX]]
 * [[vim]]
+* [[Python]]
