@@ -4,11 +4,18 @@
 * __`rm`__  
 * __`cp`__  
 * __`ln`__  
-* __`ls`__  
+* __`ls`__ 
+* __`tar`__
+* __`top`__
+* __`time`__
+* __`screen`__
+* __`kill`__
 * __`pushd, popd, dirs`__  
 * __`cd (-)`__  
 * __`echo`__  
-* __`ctrl-r`__  
+* __`ctrl-r`__
+* __`ctrl-c`__ 
+* __`ctrl-z`__ 
 
 ### Viewing files
 * __`cat`__  
@@ -18,6 +25,15 @@
 * __`a2ps`__  
 * __`head`__  
 * __`tail`__  
+
+### Networking
+* __`ssh`__
+* __`scp`__
+* __`wget`__
+* __`users`__
+* __`finger`__
+* __`ping`__
+* __`netstat`__
 
 ### Advanced commands, techniques
 * __`grep`__  
