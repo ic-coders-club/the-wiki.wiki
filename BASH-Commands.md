@@ -7,7 +7,7 @@
 * __`ls`__  - list directory contents
 * __`tar`__ - create tar archive
 * __`top`__ - list of currently running processes, cpu usage, etc
-* __`time`__ - prefix any command with time to see how long it takes to run
+* __`time`__ - prefix any command with this to see how long it takes to run
 * __`screen`__ - allows job persistence after log out 
 * __`kill`__ - kill a process, use -9 flag if it resists you
 * __`pushd, popd, dirs`__  
@@ -40,7 +40,7 @@
 * __[`sed`](sed)__  - command driven text editor
 * __`touch`__  
 * __`find`__  - find files matching a pattern
-<* __`piping, tee, /dev/null`__  >
+* __`piping, tee, /dev/null`__  
 * __`for ...; do ...; done`__  
 * __`if ...; then ...; fi`__  
 * __`cut`__  
