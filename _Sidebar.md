@@ -7,3 +7,4 @@ Languages:
 * [[LaTeX]]
 * [[vim]]
 * [[Python]]
+* [[Doxygen]]
