@@ -1,4 +1,4 @@
-* Very useful function for command line argument parsing [argparse](http://docs.python.org/3.4/library/argparse.html). Reading the full documentation (will take at most an hour) is worth the time. 
+* Very useful function for command line argument parsing [argparse](http://docs.python.org/3.4/library/argparse.html). Reading the full documentation (will take at most an hour) is worth the time. [Here]([https://github.com/ichep-coders-club/argparse-demo]) is a demo that show some (but certainly not all!) useful features.
 
 * Python can be used as an interpreter for ROOT, instead of the standard CINT interpreter.  Although this fits less naturally with ROOT in some ways, you do gain the advantage of having a far far better interpreter to work with.  Well worth a look: [pyroot](http://root.cern.ch/drupal/content/pyroot)
 
