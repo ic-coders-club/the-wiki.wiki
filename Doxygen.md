@@ -17,3 +17,5 @@ doxygen doxygen_config_file
 ### [Demo]()
 A demo project and customised config file can be found in this wiki's snippets:
 [Doxygen demo](https://github.com/ichep-coders-club/the-wiki/tree/master/Doxygen)
+
+See the README file for details on usage.
