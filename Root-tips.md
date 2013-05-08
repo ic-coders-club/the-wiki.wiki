@@ -1,0 +1,5 @@
+* The value which ROOT refers to as the RMS is in fact the Standard Deviation, see [here.](http://root.cern.ch/root/html/TH1.html#TH1:GetRMS)
+
+* By default the points in a TGraph are editable by the mouse.  That is, if you idly click on your graph you may move a point without realising it.  This can be stopped by setting `graph->SetEditable(kFALSE)`.
+
+* Be careful not to confuse a TH2 (a 2 dimensional histogram) with a TGraph.  They may look very similar when drawn, but they are quite different (the former bins the data, the later does not).
