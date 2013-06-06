@@ -49,4 +49,5 @@
 * __`paste`__  
 * __`split`__  
 * __`wc`__  
-* __`od`__  
+* __`od`__ 
+* __` gs -dNOPAUSE -sDEVICE=pdfwrite -sOUTPUTFILE=combinedpdf.pdf -dBATCH 1.pdf 2.pdf 3.pdf`__ - combine multiple pdfs into one using ghostscript
