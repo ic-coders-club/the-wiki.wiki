@@ -1,4 +1,21 @@
-Python is amazing: high level and easy syntax.
+Be aware that not Python is ever developing and some of the functions/packages mentioned here may not work on older versions of Python. In particular the default version installed on the hep pc's is 2.4 and in some cases 2.6. You can always check Python's [official website](http://www.python.org) for the latest versions if you wanted to install a your own Python version locally.
 
-### [Useful commands](Python Commands)
-### [Useful Links](Python Links)
+### Useful functions
+* [argparse](http://docs.python.org/2.7/library/argparse.html) for very great command line parsing
+* [pprint](http://docs.python.org/2/library/pprint.html) to print e.g. dictionaries nicely
+
+### Useful packages
+* [pip](https://pypi.python.org/pypi/pip) very good package manager. Allows to install any of the packages below.
+* [matplotlib](http://matplotlib.org) if you ever wanted to conveniently plot anything like [this (click on the thumbnails to see the source code)](http://matplotlib.org/gallery.html).
+
+### Useful commands
+* __`dir(module_name)`__  - list the contents of a module
+* __`len(object)`__  - return the length of a container
+
+### Useful Links
+* [the Python Package Index](https://pypi.python.org/pypi)
+* [Python2 vs Python3](http://wiki.python.org/moin/Python2orPython3)
+* [Difference between pylab and matplotlib](http://stackoverflow.com/questions/11469336/difference-pylab-and-pyplot)
+* [scipy](http://www.scipy.org) 
+* Python can be used as an interpreter for ROOT, instead of the standard CINT interpreter.  Although this fits less naturally with ROOT in some ways, you do gain the advantage of having a far far better interpreter to work with.  Well worth a look: [pyroot](http://root.cern.ch/drupal/content/pyroot)
+* A superb site written specifically for scientists who programme, which uses Python to demonstrate the principles described [Software Carpentry](http://software-carpentry.org/)
