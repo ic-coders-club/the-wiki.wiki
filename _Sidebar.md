@@ -5,10 +5,7 @@ Languages:
 * [[BASH]]
 * [[C++]]
 * [[LaTeX]]
+* [[vim]]
 * [[Python]]
-
-
-Programs:
 * [[Doxygen]]
 * [[ROOT]]
-* [[vim]]
