@@ -1,1 +1,0 @@
-* Add a ~ in between a number and its unit e.g. `2~mm`.  This will make LaTeX keep it all on the same line.
