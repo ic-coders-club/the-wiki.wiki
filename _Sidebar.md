@@ -8,12 +8,8 @@ Languages:
 * [[Python]]
 
 
-Documentation:
+Programs/tools:
 * [[Doxygen]]
 * [[ROOT]]
-
-Text editors:
 * [[vim]]
-
-Debugging:
 * [[gdb]]
