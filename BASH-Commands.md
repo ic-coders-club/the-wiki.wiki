@@ -1,4 +1,3 @@
-## Commands
 ### Basic commands
 * __`mv`__  - move files
 * __`rm`__  - remove files
