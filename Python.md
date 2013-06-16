@@ -1,4 +1,4 @@
-Be aware that not Python is ever developing and some of the functions/packages mentioned here may not work on older versions of Python. In particular the default version installed on the hep pc's is 2.4 and in some cases 2.6. You can always check Python's [official website](http://www.python.org) for the latest versions if you wanted to install a your own Python version locally.
+Be aware that Python is constantly developing and some of the functions/packages mentioned here may not work on older versions of Python. In particular the default version installed on the HEP PC's is 2.4 and in some cases 2.6 (lx04). You can always check Python's [official website](http://www.python.org) for the latest versions if you wanted to install your own Python version locally.
 
 ### Useful functions
 * [argparse](http://docs.python.org/2.7/library/argparse.html) for very great command line parsing
