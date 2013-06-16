@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Wiki help]]
+* [[Sandbox]]
 
 Languages:
 * [[BASH]]
