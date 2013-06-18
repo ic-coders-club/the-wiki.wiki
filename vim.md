@@ -1,4 +1,4 @@
-The only real Text editor available.  All other editors are for biologists.
+One of the best Text editors.  Other editors are also available.
 
 ### Links 
 - http://www.vim.org/
