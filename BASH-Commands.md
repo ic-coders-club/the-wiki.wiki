@@ -1,4 +1,4 @@
-### Basic commands
+### Basic shell commands
 * __`mv`__  - move files
 * __`rm`__  - remove files
 * __`cp`__  - copy files
