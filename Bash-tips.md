@@ -17,3 +17,7 @@ In many cases a BASH / Unix user will be connecting to a remote server to which 
   * ```export LD_LIBRARY_PATH=${HOME}/lib:${LD_LIBRARY_PATH}```
  
  These may need enclosing ```if``` - ```fi``` statements if they are previously unset.
+
+Test by sourcing the .bashrc then typing the name of the code's executable.
+
+A good example of this procedure can be found when installing ROOT from source.
