@@ -2,6 +2,10 @@
 
 Apart from the links below, we also keep a [list](BASH Commands) of useful commands.
 
+### Useful tips
+
+Various [tips and techniques](BASH Tips) for using BASH and Unix which are more than simple commands
+
 ### Useful Links
 * [ How to configure the bash prompt ](http://linuxconfig.org/Bash_prompt_basics)
 * [Iterating over each file (Avoid using LS) ](http://mywiki.wooledge.org/ParsingLs)
