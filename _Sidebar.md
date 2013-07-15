@@ -14,3 +14,4 @@ Programs/tools:
 * [[ROOT]]
 * [[vim]]
 * [[gdb]]
+* [[Gnuplot]]
