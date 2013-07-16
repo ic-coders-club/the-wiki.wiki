@@ -3,5 +3,5 @@ ROOT is a high energy physics analysis framework, which most of us have a love -
 ### Tips
 * The value which ROOT refers to as the RMS is in fact the Standard Deviation, see [here.](http://root.cern.ch/root/html/TH1.html#TH1:GetRMS)
 * By default the points in a TGraph are editable by the mouse.  That is, if you idly click on your graph you may move a point without realising it.  This can be stopped by setting `graph->SetEditable(kFALSE)`.
-* Be careful not to confuse a TH2 (a 2 dimensional histogram) with a TGraph.  They may look very similar when drawn, but they are quite different (the former bins the data, the later does not).
+* Be careful not to confuse a TH2 (a 2 dimensional histogram) with a TGraph.  They may look very similar when drawn, but they are quite different (the former bins the data, the latter does not).
 * Be aware that drawing 2d histograms (TH2) with the scatter option does not put markers in the exact location of the corresponding entry, but instead puts the marker at a random location within the limits of the bin. 
