@@ -9,8 +9,9 @@ Be aware that Python is constantly developing and some of the functions/packages
 * [matplotlib](http://matplotlib.org) if you ever wanted to conveniently plot anything like [this (click on the thumbnails to see the source code)](http://matplotlib.org/gallery.html).
 
 ### Useful commands
-* __`dir(module_name)`__  - list the contents of a module
-* __`len(object)`__  - return the length of a container
+* `dir(module_name)`  - list the contents of a module
+* `len(object)` - return the length of a container
+* `numpy.loadtxt('mytext.txt')` - for loading text files into numpy arrays. [Click here for documentation](http://docs.scipy.org/doc/numpy/reference/generated/numpy.loadtxt.html). Hint: use `usecols`  - option.
 
 ### Useful Links
 * [the Python Package Index](https://pypi.python.org/pypi)
