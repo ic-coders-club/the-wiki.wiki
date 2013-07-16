@@ -7,6 +7,7 @@ Be aware that Python is constantly developing and some of the functions/packages
 ### Useful packages
 * [pip](https://pypi.python.org/pypi/pip) very good package manager. Allows to install any of the packages below.
 * [matplotlib](http://matplotlib.org) if you ever wanted to conveniently plot anything like [this (click on the thumbnails to see the source code)](http://matplotlib.org/gallery.html).
+* [rootplot](https://pypi.python.org/pypi/rootplot) with the important module [`root2matplotlib`](http://pythonhosted.org/rootplot/root2matplotlib.html#module-root2matplotlib). [Click here for documentation](http://pythonhosted.org/rootplot/)
 
 ### Useful commands
 * `dir(module_name)`  - list the contents of a module
