@@ -1,5 +1,8 @@
 ROOT is a high energy physics analysis framework, which most of us have a love - hate relationship with.
 
+### Links
+* This page has some useful tips and tricks for working with ROOT, from plotting and fitting to outputting files: http://home.fnal.gov/~kalanand/roottips.html
+
 ### Tips
 * The value which ROOT refers to as the RMS is in fact the Standard Deviation, see [here.](http://root.cern.ch/root/html/TH1.html#TH1:GetRMS)
 * By default the points in a TGraph are editable by the mouse.  That is, if you idly click on your graph you may move a point without realising it.  This can be stopped by setting `graph->SetEditable(kFALSE)`.
