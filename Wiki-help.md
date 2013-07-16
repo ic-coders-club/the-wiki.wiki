@@ -16,7 +16,7 @@ This means that to impose some structure on this wiki,  the following convention
 * Try to keep pages a reasonable size.  Not too large, not too small.  If a page becomes dominated by mentions for a specific subset of the language, put those into a separate page.  On the other hand, if pages are too small and could be grouped together logically, then merge them into a single page.
 
 ### [Some tips for editing this wiki:]()
-* Make title's blue:  Wrap headings in `[...]()` which makes markdown think it's a link and display it as such.  It's hacky, but improves the appearance (I think).
+* Make sure you press `Preview` before you `Save` changes to a page.  The sidebar won't be displayed in this preview however.
 * Another tip
 * Yet another tip
 * And another
