@@ -1,7 +1,8 @@
 Be aware that Python is constantly developing and some of the functions/packages mentioned here may not work on older versions of Python. In particular the default version installed on the HEP PC's is 2.4 and in some cases 2.6 (lx04). You can always check Python's [official website](http://www.python.org) for the latest versions if you wanted to install your own Python version locally.
 
 ### Useful functions
-* [argparse](http://docs.python.org/2.7/library/argparse.html) for very great command line parsing
+* [argparse](http://docs.python.org/2.7/library/argparse.html) for very great command line parsing (Need python 2.7 or greater)
+* [optparse](http://docs.python.org/2.6/library/optparse.html) Similar to ArgParse, but works in 2.6 (as on lx04)
 * [pprint](http://docs.python.org/2/library/pprint.html) to print e.g. dictionaries nicely
 
 ### Useful packages
