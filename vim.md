@@ -16,4 +16,12 @@ The following are suggestions from Ray's demonstration (test them on the command
 - Commands can be mapped to key combinations:
     * For normal mode commands use ```nmap :<short_cut> <ex_mode_commands>```
     * For insert mode commands use ```imap <short_cut> <text_to_insert>```
-- To displat all customised options type just: ```:set``` and hit return.  All options (including non-customised ones) can be displayed with ```:set all```.
+- To display all customised options type just: ```:set``` and hit return.  All options (including non-customised ones) can be displayed with ```:set all```.
+
+### Spell checking
+Vim can spell check as you type, highlighting spelling mistakes and some grammatical errors.  It's amazing!
+- To toggle  spell checking on and off, use: `:setlocal spell! spelllang=en_gb`. 
+- Skip to the next highlighted word with `]s` or backwards with `[s`.
+- Skip to the next mispelled word with `]S` and backwards `[S`.
+- To view a list of suggested spellings for the current word, do: `z=`.
+- Use vim's built in help for a full summary: `:help spell`
