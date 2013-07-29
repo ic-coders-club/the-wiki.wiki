@@ -17,6 +17,13 @@ The following are suggestions from Ray's demonstration (test them on the command
     * For normal mode commands use ```nmap :<short_cut> <ex_mode_commands>```
     * For insert mode commands use ```imap <short_cut> <text_to_insert>```
 - To display all customised options type just: ```:set``` and hit return.  All options (including non-customised ones) can be displayed with ```:set all```.
+- Plugins can be downloaded and easily added to Vim to add functionality.  See [below](vim#Plugins) for more info on plugins.
+
+### Plugins
+Plugins offer the ability to extend the normal vim functionality.  
+They're simple to add too.  Just find the vim `plugin` subdirectory in your home directory (almost certainly `~/.vim/plugin`, but you may need to create it), then simply place any plugin scripts you want to add, in there.  For more info, open vim and type `:help plugin`.
+#### Useful Plugins
+- [vcscommand](http://www.vim.org/scripts/script.php?script_id=90) let's use many version control system tools within vim.  Most notably, with this plugin installed, type `:VCSVimDiff` and the current buffer will be diffed against it's last revision in the repository, and displayed using vimdiff alongside the current file.
 
 ### Spell checking
 Vim can spell check as you type, highlighting spelling mistakes and some grammatical errors.  It's amazing!
