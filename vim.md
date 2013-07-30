@@ -31,5 +31,5 @@ Vim can spell check as you type, highlighting spelling mistakes and some grammat
 Plugins offer the ability to extend the normal vim functionality.  
 They're simple to add too, either by using a 'vimball' to install which vim install's itself, or by copying the script into the `~/.vim/plugin` directory yourself.  For more info, open vim and type `:help plugin`.
 #### Useful Plugins
-- [vcscommand](http://www.vim.org/scripts/script.php?script_id=90) let's use many version control system tools within vim.  Most notably, with this plugin installed, type `:VCSVimDiff` and the current buffer will be diffed against it's last revision in the repository, and displayed using vimdiff alongside the current file.
+- [vcscommand](http://www.vim.org/scripts/script.php?script_id=90) let's you use various different version control system tools directly within vim.  Most notably, with this plugin installed, type `:VCSVimDiff` and the current buffer will be diffed against it's last revision in the repository, and displayed using vimdiff alongside the current file.
 - [Align](http://www.vim.org/scripts/script.php?script_id=294) let's you automatically align columns around a given delimiter. Simply select a range of rows in visual mode and then type `:'<,'>Align |` if you wish to align on all `|`.
