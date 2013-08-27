@@ -5,7 +5,7 @@
 Club Matters
 * [[Meetings]]
 * [[Suggestions for Topics]]
-* [[Links]]
+* [Club Links](Links)
 
 Languages:
 * [[BASH]]
