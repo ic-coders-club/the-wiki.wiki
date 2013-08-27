@@ -2,6 +2,10 @@
 * [[Wiki help]]
 * [[Sandbox]]
 
+Club Matters
+* [[Meetings]]
+* [[Suggestions for Topics]]
+
 Languages:
 * [[BASH]]
 * [[C++]]
