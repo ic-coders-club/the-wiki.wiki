@@ -2,6 +2,7 @@ ROOT is a high energy physics analysis framework, which most of us have a love -
 
 ### Links
 * This page has some useful tips and tricks for working with ROOT, from plotting and fitting to outputting files: http://home.fnal.gov/~kalanand/roottips.html
+* PyROOT is a python module which allows you to access ROOT functionality from within python.  This gives you the beauty of the python interpreter coupled with the power of ROOT. For large data processing however the performance is far worse, and compiled ROOT remains the best choice. See http://root.cern.ch/drupal/content/pyroot
 
 ### Tips
 * The value which ROOT refers to as the RMS is in fact the Standard Deviation, see [here.](http://root.cern.ch/root/html/TH1.html#TH1:GetRMS)
