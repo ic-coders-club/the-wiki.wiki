@@ -3,3 +3,9 @@ This page is for anyone with ideas about what would make good topics for future 
 * Design Patterns
 * Inkscape
 * Debugging
+* Interaction with hardware
+* Universal Meta Language (UML)
+* Mathematica
+* Matlab
+* Labview
+* C++ Standard Template Library (STL)
