@@ -35,7 +35,7 @@
 * __`netstat`__ - display a list of current network connections
 
 ### Handling standard output
-Piping into these commands and the output will be reformatted.  In many cases you can often give a file and the command is run over the contents of that file.__ __
+Piping into these commands and the output will be reformatted.  In many cases you can often give a file and the command is run over the contents of that file.
 * `/dev/null` - Redirection into this file will silence any output.  
 * `sort` - Sort the input.  Use with `-k` to specify which field to sort on.
 * `uniq` - Removes consecutive duplicate lines of input.  `-c` will also count the number instances.  Often useful with `sort` to count the total occurrences of each line in a file / input.
