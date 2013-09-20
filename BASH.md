@@ -1,4 +1,4 @@
-### Useful commands
+### [Useful commands](BASH Commands)
 
 Apart from the links below, we also keep a [list](BASH Commands) of useful commands.
 
