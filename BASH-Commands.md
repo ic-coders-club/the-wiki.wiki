@@ -34,19 +34,23 @@
 * __`ping`__ - check a connection to a remote machine
 * __`netstat`__ - display a list of current network connections
 
+### Handling standard output
+Piping into these commands and the output will be reformatted.  In many cases you can often give a file and the command is run over the contents of that file.__ __
+* `/dev/null` - Redirection into this file will silence any output.  
+* `sort` - Sort the input.  Use with `-k` to specify which field to sort on.
+* `uniq` - Removes consecutive duplicate lines of input.  `-c` will also count the number instances.  Often useful with `sort` to count the total occurrences of each line in a file / input.
+* `wc`  - Word count.  Use with `-l` to count the number of lines in a file / input.
+* `od` - Write out every character in the input.  Useful to detect dodgy escapings, spaces newlines etc.
+* `column` - Format the output.  Use with `-t` to align all the columns evenly.
+* `tee FILE` - Turns a pipe into a 'Tee' by both displaying it on the screen and redirecting the input into `FILE`.  The `-a` option will append to the file as opposed to overwriting it.
+
 ### Advanced commands, techniques
 * __`grep`__  - search for text in a file
-* __[`sed`](sed)__  - command driven text editor
-* __`touch`__  
+* __[`sed`](sed)__  - Edits the contents of a stream.
+* __`touch`__  - 
 * __`find`__  - find files matching a pattern
-* __`piping, tee, /dev/null`__  
 * __`for ...; do ...; done`__  
 * __`if ...; then ...; fi`__  
-* __`cut`__  
-* __`sort`__  
-* __`uniq`__  
 * __`paste`__  
 * __`split`__  
-* __`wc`__  
-* __`od`__ 
 * __` gs -dNOPAUSE -sDEVICE=pdfwrite -sOUTPUTFILE=combinedpdf.pdf -dBATCH 1.pdf 2.pdf 3.pdf`__ - combine multiple pdfs into one using ghostscript
