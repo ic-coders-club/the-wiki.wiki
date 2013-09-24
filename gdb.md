@@ -1,5 +1,8 @@
 [gdb](http://www.gnu.org/software/gdb/) is an incredibly powerful debugging tool. It allows you to step through your code line by line, check/set variable values, set break points, ... 
 
+###Tutorial
+[This](http://www.unknownroad.com/rtfm/gdbtut/gdbtoc.html) tutorial is a very good starting point. 
+
 ### QuickStart
 1. Compile your code:  Make sure you use the `-g` option for gcc (assuming this is c++ being compiled with gcc).
 2. Load the program into gdb: `gdb some_program`
@@ -16,5 +19,4 @@
 * `frame ID` - 
 
 ###Links
-* [This tutorial is a good starting point](http://www.unknownroad.com/rtfm/gdbtut/gdbtoc.html)
-
+* [This](http://www.unknownroad.com/rtfm/gdbtut/gdbtoc.html) tutorial is a very good starting point
