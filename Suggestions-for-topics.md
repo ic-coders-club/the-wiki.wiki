@@ -9,3 +9,4 @@ This page is for anyone with ideas about what would make good topics for future 
 * Matlab
 * Labview
 * C++ Standard Template Library (STL)
+* Bash tips
