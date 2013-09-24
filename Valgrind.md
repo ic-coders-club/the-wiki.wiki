@@ -9,4 +9,4 @@ The default tool is Memcheck - the one most commonly used and perfect for findin
 
 ### Hints and Tips
 * Don't use Memcheck with python! It is possible but it involves recompiling the python binaries with different options, and a suppression file with to clean up the errors. Python runs _everything_ on the heap and does not use the standard _new_ or _delete_ functions, hence Valgrind struggles to track the memory usage.
-* There are multiple tools within Valgrind. Give 'em a go! ( Memcheck, Cachegrind, Callgrind, Massif, Helgrind, DRD)
+* There are multiple tools within Valgrind. Give 'em a go! (Memcheck, Cachegrind, Callgrind, Massif, Helgrind, DRD)
