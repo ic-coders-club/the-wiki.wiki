@@ -1,7 +1,7 @@
 [gdb](http://www.gnu.org/software/gdb/) is an incredibly powerful debugging tool. It allows you to step through your code line by line, check/set variable values, set break points, ... 
 
 ###Tutorial
-This tutorial is a very good starting point: http://www.unknownroad.com/rtfm/gdbtut/gdbtoc.html 
+__This tutorial is a very good starting point: http://www.unknownroad.com/rtfm/gdbtut/gdbtoc.html__
 
 
 ### QuickStart
