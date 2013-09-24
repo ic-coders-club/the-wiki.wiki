@@ -18,5 +18,6 @@ Programs/tools:
 * [[Doxygen]]
 * [[ROOT]]
 * [[vim]]
+* [[Valgrind]]
 * [[gdb]]
 * [[Gnuplot]]
