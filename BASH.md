@@ -2,7 +2,7 @@
 
 Apart from the links below, we also keep a [list](BASH Commands) of useful commands.
 
-### Useful tips
+### [Useful tips](BASH Tips)
 
 Various [tips and techniques](BASH Tips) for using BASH and Unix which are more than simple commands
 
