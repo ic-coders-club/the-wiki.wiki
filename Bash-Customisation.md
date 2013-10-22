@@ -20,6 +20,7 @@ __.bashrc tips__
   - `HISTCONTROL` - Allows extended options when handling history.  For example: `HISTCONTROL="ignoredups"` will prevent consecutively repeated, identical commands from being added to the history.  See <http://aplawrence.com/Linux/bash_history.html> for more.
 
 __.inputrc tips__
+
 Adding commands to the inputrc file allows you to make command line navigation much easier.  See <http://unix.stackexchange.com/questions/24132/what-is-the-general-format-of-keyname-for-key-bindings-in-inputrc-file#24133> and <https://code.google.com/p/iterm2/wiki/Keybindings#External_resources> for more info.
 Useful commands to add to an .inputrc file:
 * Jump words left and right:
