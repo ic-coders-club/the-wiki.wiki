@@ -12,7 +12,7 @@ __This tutorial is a very good starting point: http://www.unknownroad.com/rtfm/g
 
 ### Useful Commands
 * `run <program-arguments>` - Pass `<program-arguments>` to the program being called in gdb.
-* `backtrace` - Print the backtrace
+* `backtrace` aka `bt` - Print the backtrace
 * `info locals` - Displays the local variables and their values currently in scope.
 * `call FUNCTION()` - Calls the function called `FUNCTION`.
 *  `break <file-name>:<line-number>` or `break <function-name>` - Define breakpoints
