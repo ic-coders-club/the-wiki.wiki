@@ -10,3 +10,4 @@ This page is for anyone with ideas about what would make good topics for future 
 * Labview
 * C++ Standard Template Library (STL)
 * Bash tips
+* Use of bib-tex (Ulrik would be happy to give demonstration)
