@@ -2,7 +2,7 @@ Line-by-line analysis and modification program. It is typically described as a p
 
 ### Tips
 - Useful for quick analysis and modification of large column-based data files
-- Also useful for quick one-liners in complex Bash commands. Eg: "wc -l | awk '{ print $1 }'"
+- Also useful for quick one-liners in complex Bash commands. Eg: `wc -l | awk '{ print $1 }'`
 
 
 ### Links
