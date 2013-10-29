@@ -25,6 +25,7 @@ What I will do (unless I find something that is actually useful)
   1. Browse T2K bugzilla and find something interesting
   1. Pretend to edit that bug page
   1. Look something up the ROOT Reference Manual
+  1. Add today's date to tomorrow's
   1. Check past emails for related messages
   1. Check how Palace's managerial search is going
   1. Paste some text from my emails into some code
