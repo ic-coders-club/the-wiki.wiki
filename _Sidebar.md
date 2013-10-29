@@ -9,9 +9,9 @@ Club Matters
 
 Languages:
 * [[BASH]]
-  - [Commands](BASH Commands)
-  - [Tips](BASH Tips)
-  - [Customisation](BASH Customisation)
+  - [Commands](wiki/BASH Commands)
+  - [Tips](wiki/BASH Tips)
+  - [Customisation](wiki/BASH Customisation)
 * [[C++]]
 * [[LaTeX]]
 * [[Python]]
