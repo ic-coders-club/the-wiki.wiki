@@ -7,6 +7,12 @@ When Bash is started several files are 'sourced'.  By placing commands in these 
 ### Tips for customisation
 __.bashrc tips__
 * `alias` - can be used to create shortcut commands, or for automatically setting useful options for a common command.  For example: `alias vim='vim -O'` will make vim open multiple files in vertical splits as opposed the default horizontal splits.  Aliases are best placed in the `.bashrc` file.
+Some very handy aliases that most people include are to prevent over-writing or deleting files by mistake.  Do this by aliasing in the `-i` option for rm, cp and mv:
+```bash
+alias rm="rm -i"
+alias mv="mv -i"
+alias cp="cp -i"
+```
 * Function definitions - For more complex commands that want to handle arguments, you can place function definitions in the .bashrc file to achieve this.
 * Shell options: built-in bash shell options can be set using `shopt -s OPTION`.  See <http://wiki.bash-hackers.org/internals/shell_options> for a good list.  To view the current value of any variable, `echo $VARIABLE` will show it.  My favourites include:
   - `extglob` - allows negative globbing so `ls !(*.cpp)` will list all files that don't have `.cpp` as their extension.
@@ -33,4 +39,3 @@ Useful commands to add to an .inputrc file:
 "\e[A": history-search-backward
 "\e[B": history-search-forward
 ```
-
