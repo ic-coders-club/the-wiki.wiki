@@ -15,7 +15,7 @@ What I use
   * Email Client: **[mutt](http://www.mutt.org/)**
   * Editor: **[vim](http://www.vim.org/)**
   * Scripting Language: **[PERL](http://www.perl.org/)** (not BASH....)
-  * Search Engines: **[Duck Duck Go](https://duckduckgo.com/) + [Start Page](https://www.startpage.com/), although I actually use ``!s`` in Duck Duck Go**
+  * Search Engines: **[Duck Duck Go](https://duckduckgo.com/) + [Start Page](https://www.startpage.com/), although I actually use [!s](https://duckduckgo.com/bang.html) in Duck Duck Go**
   * Backspace: **Control-H**
   * Return: **Control-M**
   * Escape: **Control-[**
