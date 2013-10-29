@@ -21,3 +21,5 @@ Programs/tools:
 * [[Valgrind]]
 * [[gdb]]
 * [[Gnuplot]]
+* [[sed]]
+* [[awk]]
