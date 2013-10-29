@@ -9,13 +9,13 @@ What I use
 ----------
 
   * Operating System: **GNU/Linux** (Fedora 18 on my laptop)
-  * Window Manager: **xmonad + Gnome**
-  * Terminal Manager: **GNU Screen**
-  * Web Browser: **w3m**
-  * Email Client: **mutt**
-  * Editor: **vim**
-  * Scripting Language: **PERL** (not BASH....)
-  * Search Engines: **Duck Duck Go + Start Page**
+  * Window Manager: **[xmonad](http://xmonad.org/) + Gnome**
+  * Terminal Manager: **[GNU Screen](https://www.gnu.org/software/screen/)**
+  * Web Browser: **[w3m](http://sourceforge.net/projects/w3m/)**
+  * Email Client: **[mutt](http://www.mutt.org/)**
+  * Editor: **[vim](http://www.vim.org/)**
+  * Scripting Language: **[PERL](http://www.perl.org/)** (not BASH....)
+  * Search Engines: **[Duck Duck Go](https://duckduckgo.com/) + [Start Page](https://www.startpage.com/), although I actually use ``!s`` in Duck Duck Go**
   * Backspace: **Control-H**
   * Return: **Control-M**
   * Escape: **Control-[**
