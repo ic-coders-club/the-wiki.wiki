@@ -14,6 +14,7 @@ What I use
   * Web Browser: **w3m**
   * Email Client: **mutt**
   * Editor: **vim**
+  * Scripting Language: **PERL** (not BASH....)
   * Search Engines: **Duck Duck Go + Start Page**
   * Mouse / trackpad: **none**
 
