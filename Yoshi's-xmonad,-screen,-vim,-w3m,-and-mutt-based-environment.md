@@ -16,6 +16,9 @@ What I use
   * Editor: **vim**
   * Scripting Language: **PERL** (not BASH....)
   * Search Engines: **Duck Duck Go + Start Page**
+  * Backspace: Control-H
+  * Return: Control-M
+  * Escape: Control-[
   * Mouse / trackpad: **none**
 
 What I will do (unless I find something that is actually useful)
