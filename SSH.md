@@ -9,7 +9,7 @@ where remote_server_name represents the full remote server name. This will mount
 ```
 fusermount -u lx_home
 ```
-* Use the config file.  Creating a file called ~/.ssh/config allows you create a great many labour saving devices, including host aliases, automatic tunnels and port redirections, keep alive pings, multiplexing, and so. See the links below for an introduction. A simple example providing aliases: 
+* Use the config file.  Creating a file called ~/.ssh/config allows you to create a great many labour saving devices, including host aliases, automatic tunnels and port redirections, keep alive pings, multiplexing, and so. See the links below for an introduction. A simple example providing aliases: 
 ```
 # ~/.ssh/config
 Host lx04
