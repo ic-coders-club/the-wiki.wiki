@@ -26,7 +26,7 @@
 * __`tail`__  - monitor a file, printing additions to screen in real time
 
 ### Networking
-* __`ssh`__ - ssh shell
+* __[`ssh`](ssh)__ - ssh shell
 * __`scp`__ - secure shell copy
 * __`wget`__ - pull a file from a url
 * __`users`__ - list currents users logged in to a machine
