@@ -27,7 +27,7 @@ Host mbg
 	User jbloggs
 	HostKeyAlias mbg
 ```
-This would provide short aliases instead of the full long user name (recognised by both ssh and scp).  Further, opening a ssh connection to the gateway machine, now aliased as gway, would then allow mbg (machine behind gateway) to be connected to as if the connection were direct (far easier than hoping from machine to machine).
+This would provide short aliases instead of the full long server name (recognised by both ssh and scp).  Further, opening a ssh connection to the gateway machine, now aliased as gway, would then allow mbg (machine behind gateway) to be connected to as if the connection were direct (far easier than hoping from machine to machine).
 
 ### Links
 * A great description of creating ssh tunnels easily using the ssh config file can be found at http://magazine.redhat.com/2007/11/27/advanced-ssh-configuration-and-tunneling-we-dont-need-no-stinking-vpn-software/
