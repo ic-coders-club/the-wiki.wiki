@@ -26,3 +26,4 @@ Programs/tools:
 * [[Gnuplot]]
 * [[sed]]
 * [[awk]]
+* [[ssh]]
