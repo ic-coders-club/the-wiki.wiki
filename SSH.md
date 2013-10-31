@@ -9,17 +9,25 @@ where remote_server_name represents the full remote server name. This will mount
 ```
 fusermount -u lx_home
 ```
-* Use the config file.  Creating a file called ~/.ssh/config allows you to create a great many labour saving devices, including host aliases, automatic tunnels and port redirections, keep alive pings, multiplexing, and so. See the links below for an introduction. A simple example providing aliases: 
+* Use the config file.  Creating a file called ~/.ssh/config allows you to create a great many labour saving devices, including host aliases, automatic tunnels and port redirections, keep alive pings, multiplexing, and so. See the links below for an introduction. A simple example: 
 ```
 # ~/.ssh/config
+# A simple server alias
 Host lx04
 	HostName remote_server_name04
-	User bloggs
-Host lx05
-	HostName remote_server_name05
 	User jbloggs
+# Set up a tunnel automatically to a remote server behind a gateway machine
+Host gway
+	HostName remote_gateway_name
+	User jbloggs
+	LocalForward localhost:7000 machine_behind_gateway:22
+Host mbg
+	HostName localhost
+	Port 7000
+	User jbloggs
+	HostKeyAlias mbg
 ```
-would provide short aliases instead of the full long user name (recognised by both ssh and scp).
+This would provide short aliases instead of the full long user name (recognised by both ssh and scp).  Further, opening a ssh connection to the gateway machine, now aliased as gway, would then allow mbg (machine behind gateway) to be connected to as if the connection were direct (far easier than hoping from machine to machine).
 
 ### Links
 * A great description of creating ssh tunnels easily using the ssh config file can be found at http://magazine.redhat.com/2007/11/27/advanced-ssh-configuration-and-tunneling-we-dont-need-no-stinking-vpn-software/
