@@ -1,7 +1,7 @@
 SSH stands for Secure SHell.  It represent the most common way of connecting to remote machines in HEP.  Most people are familiar with its basic usage but there are many techniques which will make your life a lot quicker and easier.
 
 ### Tips
-* Use sshfs to mount remote drives as if they were local e.g. after creating a folder in your local computer home directory called 'lx_home':
+* Use **sshfs** to mount remote drives as if they were local e.g. after creating a folder in your local computer home directory called 'lx_home':
 ```
 sshfs -o workaround=rename remote_server_name:/home/hep/jbloggs ~/lx_home
 ```
@@ -9,7 +9,7 @@ where remote_server_name represents the full remote server name. This will mount
 ```
 fusermount -u lx_home
 ```
-* Use the config file.  Creating a file called ~/.ssh/config allows you to create a great many labour saving devices, including host aliases, automatic tunnels and port redirections, keep alive pings, multiplexing, and so. See the links below for an introduction. A simple example: 
+* Use the **config file**.  Creating a file called ~/.ssh/config allows you to create a great many labour saving devices, including host aliases, automatic tunnels and port redirections, keep alive pings, multiplexing, and so. See the links below for an introduction. A simple example: 
 ```
 # ~/.ssh/config
 # A simple server alias
@@ -29,5 +29,13 @@ Host mbg
 ```
 This would provide short aliases instead of the full long server name (recognised by both ssh and scp).  Further, opening a ssh connection to the gateway machine, now aliased as gway, would then allow mbg (machine behind gateway) to be connected to as if the connection were direct (far easier than hoping from machine to machine).
 
+* **Multiplexing** allows sharing of the same TCP connection (no need to keep logging in to a remote machine).  Add the following line to the top of your config file to enable it.  A description is given in the multiplexing link below.
+```
+Host *
+   ControlMaster auto
+   ControlPath ~/.ssh/master-%r@%h:%p
+```
+
 ### Links
 * A great description of creating ssh tunnels easily using the ssh config file can be found at http://magazine.redhat.com/2007/11/27/advanced-ssh-configuration-and-tunneling-we-dont-need-no-stinking-vpn-software/
+* A quick guide to multiplexing: http://www.linuxjournal.com/content/speed-multiple-ssh-connections-same-server
