@@ -29,7 +29,7 @@ Host mbg
 ```
 This would provide short aliases instead of the full long server name (recognised by both ssh and scp).  Further, opening a ssh connection to the gateway machine, now aliased as gway, would then allow mbg (machine behind gateway) to be connected to as if the connection were direct (far easier than hoping from machine to machine).
 
-* **Multiplexing** allows sharing of the same TCP connection (no need to keep logging in to a remote machine).  Add the following line to the top of your config file to enable it.  A description is given in the multiplexing link below.
+* **Multiplexing** allows sharing of the same TCP connection between multiple ssh connections. This means that after the initial login to the remote machine, all subsequent shells will no longer need a password to be entered, and scp will be able to perform tab auto-complete for paths.  Add the following line to the top of your config file to enable it.  A description is given in the multiplexing link below.
 ```
 Host *
    ControlMaster auto
