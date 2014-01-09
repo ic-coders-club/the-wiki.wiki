@@ -2,6 +2,7 @@ One of the best Text editors.  Other editors are also available.
 
 ### Tips
 - Type ```vimtutor``` on the command prompt to open a tutorial session on how to use vim.
+- Add a column marker (to stay within a style guide say) use ```:set colorcolumn=100``` for a marker at column 100
 
 ### Links 
 - http://www.vim.org/
