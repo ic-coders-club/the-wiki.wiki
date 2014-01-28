@@ -34,3 +34,4 @@ They're simple to add too, either by using a 'vimball' to install which vim inst
 #### Useful Plugins
 - [vcscommand](http://www.vim.org/scripts/script.php?script_id=90) let's you use various different version control system tools directly within vim.  Most notably, with this plugin installed, type `:VCSVimDiff` and the current buffer will be diffed against it's last revision in the repository, and displayed using vimdiff alongside the current file.
 - [Align](http://www.vim.org/scripts/script.php?script_id=294) let's you automatically align columns around a given delimiter. Simply select a range of rows in visual mode and then type `:'<,'>Align |` if you wish to align on all `|`.
+- [camelcasemotion](http://www.vim.org/scripts/script.php?script_id=1905) adds `,w`,`,b` and `,e` controls to help navigation among words that use either CamelCase: `AnIdentifier`, or are underscore_separated: `an_identifier`.  SERIOUSLY useful for coding.
