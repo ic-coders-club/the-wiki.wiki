@@ -11,7 +11,6 @@ This page is for anyone with ideas about what would make good topics for future 
 * Mathematica / Alpha
 * Matlab
 * C++ Standard Template Library (STL) (Seconded: Ben K, Jan '14)
-* Use of bib-tex (Ulrik would be happy to give demonstration)
 * Makefiles other build systems
 * GRID: Ganga job submission framework
 
@@ -20,4 +19,4 @@ Past meeting topics (for possible re-use):
 * Bash tips
 * Vim tips
 * Plotting tools (competition)
-
+* Using bib-tex
