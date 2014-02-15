@@ -3,6 +3,8 @@ One of the best Text editors.  Other editors are also available.
 ### Tips
 - Type ```vimtutor``` on the command prompt to open a tutorial session on how to use vim.
 - Add a column marker (to stay within a style guide say) use ```:set colorcolumn=100``` for a marker at column 100
+- Most versions of vim can browse directories directly (give a directory as the filename)
+- Most versions of vim can browse tar files, even if they're compressed.  It can even open files contained in the tar for reading and editing.
 
 ### Links 
 - http://www.vim.org/
