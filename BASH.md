@@ -10,6 +10,7 @@ Various [tips and techniques](BASH Tips) for using BASH and Unix which are more 
 Bash provides many ways in which it can be customised.  [Our page](BASH Customisation) on Customisation gives some ideas for customisations we think are useful.
 
 ### Useful Links
+* A great selection of nifty commands: http://www.commandlinefu.com
 * A very complete [online text-book](http://www.linuxtopia.org/online_books/advanced_bash_scripting_guide/) for scripting in Bash
 * [ How to configure the bash prompt ](http://linuxconfig.org/Bash_prompt_basics)
 * [Iterating over each file (Avoid using LS) ](http://mywiki.wooledge.org/ParsingLs)
