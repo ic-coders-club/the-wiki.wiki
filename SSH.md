@@ -35,6 +35,10 @@ Host *
    ControlMaster auto
    ControlPath ~/.ssh/master-%r@%h:%p
 ```
+An addition tip for multiplexing, when you run multiple SSH Sessions, all must be closed in order to close the first one (the one that started the multiplexing). To avoid this, you can start and SSH session in the background with the following command.
+```
+ssh -f -N -Y someone@lx05.hep.ph.ic.ac.uk
+```
 
 ### Links
 * A great description of creating ssh tunnels easily using the ssh config file can be found at http://magazine.redhat.com/2007/11/27/advanced-ssh-configuration-and-tunneling-we-dont-need-no-stinking-vpn-software/
