@@ -1,7 +1,15 @@
+### Future meeting ideas
+Use the page [here](Suggestions for topics) to see what ideas we have for future meetings, to up-vote an existing one or to add a completely new one.
+
+### Archive:
 Notes from each CC meeting can be found below, including links to material discussed.
 
-* [2014-02-25](Meeting 2014 02 25)
-* [2014-01-28](Meeting 2014 01 28)
-* [2013-10-29](Meeting 2013 10 29)
-* [2013-09-24](Meeting-2013-09-24)
-* [2013-08-27](Meeting-2013-08-27)
+#### 2014
+* [February](Meeting 2014 02 25)
+* [January](Meeting 2014 01 28)
+
+#### 2013
+* [November](Meeting 2013 11 26)
+* [October](Meeting 2013 10 29)
+* [September](Meeting-2013-09-24)
+* [August](Meeting-2013-08-27)
