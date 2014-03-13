@@ -11,7 +11,7 @@ This page is for anyone with ideas about what would make good topics for future 
 * Mathematica / Alpha
 * Matlab
 * C++ Standard Template Library (STL) (Seconded: Ben K, Jan '14)
-* Makefiles other build systems
+* Makefiles other build systems (CMake in particular)
 * GRID: Ganga job submission framework
 
 Past meeting topics (for possible re-use):
