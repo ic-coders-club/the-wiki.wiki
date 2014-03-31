@@ -7,7 +7,7 @@ Be aware that Python is constantly developing and some of the functions/packages
 
 ### Useful packages
 * [pip](https://pypi.python.org/pypi/pip) very good package manager. Allows to install any of the packages below.
-* [matplotlib](http://matplotlib.org) if you ever wanted to conveniently plot anything like [this (click on the thumbnails to see the source code)](http://matplotlib.org/gallery.html).
+* [numpy](http://wiki.scipy.org/Tentative_NumPy_Tutorial), [scipy](http://www.scipy.org/), [matplotlib](http://matplotlib.org) go hand in hand an make your life easy if you want to do anything that involves arrays, data, potting, interpolation, probability distributions... In other words, these three packages turn python in to MATLAB.  
 * [rootplot](https://pypi.python.org/pypi/rootplot) with the important module [`root2matplotlib`](http://pythonhosted.org/rootplot/root2matplotlib.html#module-root2matplotlib). [Click here for documentation](http://pythonhosted.org/rootplot/)
 
 ### Useful commands
@@ -19,6 +19,7 @@ Be aware that Python is constantly developing and some of the functions/packages
 * [the Python Package Index](https://pypi.python.org/pypi)
 * [Python2 vs Python3](http://wiki.python.org/moin/Python2orPython3)
 * [Difference between pylab and matplotlib](http://stackoverflow.com/questions/11469336/difference-pylab-and-pyplot)
-* [scipy](http://www.scipy.org) 
+* [Gallery of plots ](http://matplotlib.org/gallery.html).
+* Very good [numpy tutorial](http://wiki.scipy.org/Tentative_NumPy_Tutorial)
 * Python can be used as an interpreter for ROOT, instead of the standard CINT interpreter.  Although this fits less naturally with ROOT in some ways, you do gain the advantage of having a far far better interpreter to work with.  Well worth a look: [pyroot](http://root.cern.ch/drupal/content/pyroot)
 * A superb site written specifically for scientists who programme, which uses Python to demonstrate the principles described [Software Carpentry](http://software-carpentry.org/)
