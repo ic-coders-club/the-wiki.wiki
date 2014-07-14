@@ -6,5 +6,3 @@ Personally though, I'm just _here_ to **build** a ```sand-castle```, though I'm 
 ``` c++
 like this ? yes: no;
 ```
-
-[test link](attachments/test.sh)
