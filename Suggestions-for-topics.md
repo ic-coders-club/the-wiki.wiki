@@ -3,8 +3,6 @@ This page is for anyone with ideas about what would make good topics for future 
 * Vim 
 * Emacs (Second: Ben K, Feb '14)
 * Awk
-* REGEX/grep/sed
-* Design Patterns (Seconded: Ben K, Jan '14)
 * Inkscape
 * Interaction with hardware
 * Universal Meta Language (UML)
@@ -21,3 +19,5 @@ Past meeting topics (for possible re-use):
 * Vim tips
 * Plotting tools (competition)
 * Using bib-tex
+* REGEX/grep/sed
+* Design Patterns (Seconded: Ben K, Jan '14)
