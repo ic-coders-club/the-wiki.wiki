@@ -1,3 +1,6 @@
+### Yoshi's Style Guide
+Yoshi Uchida has collected some guidance for writing in LaTeX, focussed particularly for physicists.  The guide is available [here](//github.com/ichep-coders-club/the-wiki/wiki/attachments/Yoshi-Tips-v0.7.pdf).  It includes some do's and dont's for writing with latex, configuration and package suggestions, the Imperial style guide and a cheat-sheet for maths symbols.
+
 ### Useful Commands
 * Add a ~ in between a number and its unit e.g. `2~mm`.  This will make LaTeX keep it all on the same line.
 * Text wrapped in `\mbox{}` will be kept on the same line.
