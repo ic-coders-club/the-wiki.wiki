@@ -5,7 +5,7 @@ Use the page [here](Suggestions for topics) to see what ideas we have for future
 Notes from each CC meeting can be found below, including links to material discussed.
 
 #### 2015
-* [October](Meeting 2015 10 29)
+* [October](Meeting-2015-10-29)
 * ...
 * [March](Meeting 2015 03 24)
 * [February](Meeting 2015 02 19)
