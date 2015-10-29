@@ -16,6 +16,10 @@ fusermount -u lx_home
 Host lx04
 	HostName remote_server_name04
 	User jbloggs
+# A still simple alias for all lx0? machines
+Host lx0?
+        HostName %h.remove_server_name # %h substitutes host alias
+        User jbloggs
 # Set up a tunnel automatically to a remote server behind a gateway machine
 Host gway
 	HostName remote_gateway_name
