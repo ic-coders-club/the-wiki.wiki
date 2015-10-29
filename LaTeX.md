@@ -10,3 +10,4 @@ Yoshi Uchida has collected some guidance for writing in LaTeX, focussed particul
 * Beamer cheat sheet by Thierry Masson: [Beamer Cheat sheet PDF](http://www.hep.ph.ic.ac.uk/~bek07/Useful/Latex/Beamer-appearance-cheat-sheet.pdf)
 * A word count tool for LaTeX documents: [TeXcount](http://app.uio.no/ifi/texcount/)
 * Detailed LaTeX guide: [LaTeX wikibook](http://en.wikibooks.org/wiki/LaTeX)
+* Using `latexdiff` to view changes prettily: [Blog on Latexdiff](https://www.sharelatex.com/blog/2013/02/16/using-latexdiff-for-marking-changes-to-tex-documents.html)
