@@ -10,3 +10,7 @@ ROOT is a high energy physics analysis framework, which most of us have a love -
 * Be careful not to confuse a TH2 (a 2 dimensional histogram) with a TGraph.  They may look very similar when drawn, but they are quite different (the former bins the data, the latter does not).
 * Be aware that drawing 2d histograms (TH2) with the scatter option does not put markers in the exact location of the corresponding entry, but instead puts the marker at a random location within the limits of the bin. 
 * You can control what stats appear in the histogram stats box by using the command `gStyle->SetOptStat()`, for example `gStyle->SetOptStat(111111)` displays underflow and overflow information as well as the default information.  gStyle is automatically available in CINT, and can be accessed from compiled C++ by including the TFile.h header file.
+
+### Plotting in Jupyter-notebook
+
+* A small python script which help plotting on `Jupyer-notebook` beside `pyROOT` : https://gist.github.com/mazurov/6194738 
