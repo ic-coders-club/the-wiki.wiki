@@ -17,3 +17,6 @@ Keeps the list of figures and tables (needed by Imperial), concise and more rele
 
 ### Don't use bibtex, use biblatex
 It's better in so many ways and easier to customise
+
+### Save the TCanvas for all root plots in a root file. 
+It's much easier to change the axis title, zoom in on some region, etc, etc later on this way.
