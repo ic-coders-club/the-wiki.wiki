@@ -8,10 +8,61 @@ Keeps the list of figures and tables (needed by Imperial), concise and more rele
 ```
 
 ### Hepthesis bugs:
-- Whitespace inserted when a table environment created.
-- Additional full-stops added after figure / table / section numbers when working with appendix
+#### Whitespace inserted when a table environment created.
+In my version of the hepthesis class, the table environment was redefined as:
+```
+\let\@oldtable\table                                                            
+\let\@oldendtable\endtable                                                      
+\renewenvironment{table}[1][tbp]{%                                              
+  \vspace{0.4cm}%                                                               
+  \@oldtable[#1]%                                                               
+  \begin{center}%                                                               
+}{%                                                                             
+  \end{center}%                                                                 
+  \@oldendtable%                                                                
+  \ignorespacesafterend%                                                        
+} 
+```
+See that random `\vspace` inserted above the oldtable environment?  It won't float with the table, but appears in the text itself.
+
+Redefining tje table environment again in my thesis.cls removed the issue:
+```
+\renewenvironment{table}[1][tbp]{%                                                 
+  \@oldtable[#1]%                                                                  
+  \begin{center}%                                                                  
+}{%                                                                                
+  \end{center}%                                                                    
+  \@oldendtable%                                                                   
+  \ignorespacesafterend%                                                           
+} 
+```
+#### Additional full-stops added after figure / table / section numbers when working with appendix.
+Add the following in your thesis.cls file:
+```
+\KOMAoptions{numbers=noenddot}                                                     
+```
 
 ### Tip: Insert floats by encasing the float contents in a newcommand and putting that into the text
+For each chapter, set up two tex files, one for the text (eg. theory.tex) and one to declare the floats (figs/theory.tex).  `\input` the one for floats at the start of the text file.
+In the float file prepare the floats as new commands, eg:
+```latex
+\newcommand{\FigTheoryMuonDecayCloudChamber}{                                      
+\begin{figure}[tb]                                                                 
+\centering                                                                          
+\includegraphics[width=0.95\textwidth]{figs/theory/EarlyCloudChamberMuonDecay.pdf}
+\caption[One of the earliest cloud chamber photographs of a muon, taken in 1940~\cite{Williams1940102}.]{
+One of the earliest cloud chamber photographs of a muon, taken in 1940~\cite{Williams1940102}.
+In the left-most image the muon enters the chamber at point A and travels to point F, where it eventually decays to an electron which can be seen faintly leaving the image at point G.
+\label{fig:theory:muonCloudChamber}}                                                
+\end{figure}                                                                       
+} 
+```
+and now you can move the images around within the text with less chance of creating bugs as you do:
+```latex
+\FigTheorMuonDecayCloudChamber
+As can be seen in Fig.~\ref{fig:theory:muonCloudChamber}.....
+```
+It's often necessary to change where the float is inserted to help placement on the final page.
 
 ### Use the acronym package
 
